@@ -1,4 +1,7 @@
-# like-monitor 公开只读 PWA
+# 数据面板只读站点
 
-页面：https://santadygo.github.io/like-monitor-pwa/
-数据：data/mobile.json（Actions 每轮采集后导出）
+页面：https://santadygo.github.io/panel-metrics-web/
+
+数据：data/mobile.json（云端采集后自动发布）
+
+纯静态只读页面，仅供查看，不接受写入。
